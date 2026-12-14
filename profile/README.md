@@ -1,48 +1,21 @@
-<a href="https://get.lovecounter.pp.ua">
-  <img align="right" src="https://lovecounter.pp.ua/assets/icons/logo.png" alt="Oleksandr Dudynets logo" width="128"/>
+<a href="https://lovecounter.app">
+  <img align="right" src="https://github.com/user-attachments/assets/fa103bc4-1a48-438c-9ae4-ab97620cbb1b" alt="Love Counter" width="128" />
 </a>
 
 # Love Counter
-Love Counter is the perfect app for couples in love. It helps you track how long you have been together, as well as logging important moments in your relationship.
 
-> Developed by [Oleksandr Dudynets](https://dudynets.pp.ua)
+Love Counter shows how long you've been together, in years, months, days, hours, minutes and seconds. It runs on iOS, Android and the web, and has been downloaded more than a million times.
 
-## Key Features
+[Website](https://lovecounter.app) · [App Store](https://apps.apple.com/app/id6443608055) · [Google Play](https://play.google.com/store/apps/details?id=com.dudynets.lovecounter) · [Web app](https://web.lovecounter.app)
 
-### Time in Love
-- See the number of years, months, days, hours, minutes, and seconds that you are in love.
+## Features
 
-### Detailed Statistics
-- With Love Counter, you can simply click on a value to see its total.
+- **Totals and fun facts:** tap any unit to see the total since your date, with a fun fact underneath.
+- **Widgets:** the counter on your home screen, and a widget with photos from your memories.
+- **Anniversary reminders:** a notification on your anniversary and at milestones like 1,000 days.
+- **Memories:** the days you want to remember, each with photos and a note.
+- **Background:** a color or one of your own photos, and a dark mode.
+- **Backup:** move everything to a new phone, no account needed.
+- **Seven languages:** English, Ukrainian, German, Spanish, French, Polish and Portuguese.
 
-### Anniversary Date
-- Never forget the date of your anniversary again.
-
-### Events
-- Save moments that are important to you.
-
-### Notifications
-- Receive notification for each anniversary.
-
-### Sharing
-- Share your time in love in a way that works for you.
-
-### Dark Mode
-- Reduce eye strain and improve your battery life. Let your eyes rest.
-
-
-## Keep Track Of Your Aniversary
-
-From the first date to the proposal and everything in between, Love Counter is a great way to keep your love story safe and sound.
-
-Love Counter calculates the time you have been in love and displays it in a convenient form, including a detailed analysis of how many seconds, minutes, hours, days or months have passed since you started dating.
-
-The app also reminds you of all important events and anniversaries, and notifies you when they are coming up.
-
-In addition, you can easily share any of these reports with others.
-
-
-## [Download Love Counter](https://get.lovecounter.pp.ua) Today!
-
-Keep track of your relationship and celebrate every moment together!
-
+Made by [Oleksandr Dudynets](https://dudynets.dev), an independent developer from Ukraine.
